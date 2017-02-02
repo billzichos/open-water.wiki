@@ -1,5 +1,5 @@
 Welcome to the open-water wiki!
 
-Active Projects:
+# Magothy River Water Quality
 
-1. Magothy River Water Quality
+My aim is to learn more about and tell the story of the body of water in my backyard.  The Magothy River is often overlooked in broader analysis of the Chesapeake Bay, but is where I spent my childhood swimming, boating and fishing.  I believe that mine, my family's, my friends and my neighbor's lives would all benefit greatly from a healthy Magothy River.
