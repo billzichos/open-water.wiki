@@ -1,6 +1,6 @@
 Welcome to the open-water wiki!
 
-https://z2ycfq.bn1304.livefilestore.com/y3mACb1eQEZipvz8uDuuIRyQJS8XsG0nVipC_ZUPfDkSWgQvGnhn5WwIdFHL4SjU3w-EvMUlgEWVfVs01DT-_iQiwGrpNHsHHH_OGL2GBDfAZBVtbyoYB_zvpBEJiv3cp-L9bjgMs81QABJsNughKttMJ-YS7P6j9sPSHdmfxVEfUI?width=256&height=171&cropmode=none
+![](https://z2ycfq.bn1304.livefilestore.com/y3mACb1eQEZipvz8uDuuIRyQJS8XsG0nVipC_ZUPfDkSWgQvGnhn5WwIdFHL4SjU3w-EvMUlgEWVfVs01DT-_iQiwGrpNHsHHH_OGL2GBDfAZBVtbyoYB_zvpBEJiv3cp-L9bjgMs81QABJsNughKttMJ-YS7P6j9sPSHdmfxVEfUI?width=256&height=171&cropmode=none)
 
 # Magothy River Water Quality
 
